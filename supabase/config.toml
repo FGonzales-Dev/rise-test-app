@@ -1,0 +1,13 @@
+project_id = "mlmbzxwlkqvgbcatozas"
+
+[functions.create-admin-user]
+verify_jwt = false
+
+[functions.get-wallet-transfers]
+verify_jwt = false
+
+[functions.send-terms-update-notification]
+verify_jwt = false
+
+[functions.send-gcash-notification]
+verify_jwt = false
